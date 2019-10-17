@@ -1,0 +1,1 @@
+all info on this script is maintained on my [Wiki](https://dwkoen.ddns.net/doku.php?id=linux:backup.sh)
